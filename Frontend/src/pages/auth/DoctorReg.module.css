@@ -1,0 +1,176 @@
+.formPage {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 80px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.formPage h2 {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  font-size: 28px;
+  font-weight: 600;
+  font-family: "Raleway", sans-serif;
+  color: #134271;
+}
+
+.formPage h2 span {
+  color: #888;
+  font-weight: 500;
+}
+
+.formPage #copyright {
+  font-size: 13px;
+  color: #888;
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+  font-family: "Raleway", sans-serif;
+}
+
+/* -------------------------------------------------- */
+
+.formContent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.formInputs {
+  width: 100%;
+  max-width: 600px;
+  background-color: #f7faff;
+  border: 2px solid #134271;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 6px 16px rgba(19, 66, 113, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formInputs h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #134271;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.formInputs h3 span {
+  text-decoration: underline;
+}
+
+.formInputs label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #134271;
+  margin-bottom: 4px;
+}
+
+.formInputs input,
+.formInputs select {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.formInputs input:focus,
+.formInputs select:focus {
+  border-color: #134271;
+  outline: none;
+}
+
+input[type="date"] {
+  color: #747474;
+}
+
+.fieldError {
+  font-size: 12px;
+  color: red;
+  margin-top: 4px;
+}
+
+.error {
+  font-size: 14px;
+  color: red;
+  background-color: #ffecec;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#createAccount {
+  width: 180px;
+  height: 42px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(to bottom, #2966A2, #1f4b7a);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  align-self: center;
+}
+
+#createAccount:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(41, 102, 162, 0.3);
+}
+
+.formInputs hr {
+  width: 100%;
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.formInputs p {
+  font-size: 14px;
+  text-align: center;
+  color: #333;
+}
+
+/* Login Options */
+
+#loginviaGoogle,
+#loginviaCred {
+  font-size: 14px;
+  font-weight: 500;
+  color: #134271;
+  text-decoration: none;
+  width: 100%;
+  max-width: 400px;
+  height: 42px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 2px solid #134271;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 6px auto;
+}
+
+#loginviaGoogle:hover,
+#loginviaCred:hover {
+  background-color: #134271;
+  color: #ffffff;
+}
+
+#loginviaGoogle img {
+  width: 20px;
+}

@@ -1,0 +1,60 @@
+.aboutContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+.testimonialCard {
+    border-radius: 28px;
+    padding: 20px ;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #2966A2;
+}
+
+.testimonialHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.testimonialHeader h2 {
+    font-size: 36px;
+    color: white;
+    font-weight: 600;
+    font-family: "Raleway", sans-serif;
+    width: 75%;
+    text-align: center;
+}
+
+.testimonialHeader h2 span {
+    color: #66A6E5;
+}
+
+.testimonialHeader p {
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+.testimonialHeader p span {
+    font-size: 22px;
+    color: #EEC861;
+}
+
+.cards {
+    /* border: 1px solid black; */
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 0px 20px 20px;
+}

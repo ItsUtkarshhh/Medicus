@@ -1,0 +1,95 @@
+.chooseLoginPage {
+  width: 100%;
+  height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.chooseLoginPage > h2 {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #134271;
+}
+
+.chooseLoginPage > h2 > span {
+  color: #888;
+  font-weight: 500;
+}
+
+.container {
+  width: 60%;
+  max-width: 600px;
+  height: auto;
+  padding: 40px 30px;
+  background-color: #f7faff;
+  border: 2px solid #134271;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(19, 66, 113, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  z-index: 2;
+}
+
+.container > h2 {
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+  color: #134271;
+  padding: 10px 20px;
+  border-bottom: 2px solid #134271;
+}
+
+.loginOptions {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.card {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 20px 40px;
+  border-radius: 12px;
+  background-color: #134271;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(19, 66, 113, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(19, 66, 113, 0.3);
+}
+
+#copyright {
+  font-size: 13px;
+  color: #888;
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+  z-index: 2;
+}
+
+.chooseLoginPage img {
+  position: absolute;
+  bottom: 0;
+  right: -100px;
+  width: 580px;
+  max-height: 100%;
+  object-fit: contain;
+  z-index: 1;
+}

@@ -1,0 +1,93 @@
+.serviceContainer {
+    margin-top: 30px;
+    width: 100%;
+    height: max-content;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* --------------------------------- Title Styling -------------------------------------- */
+.ServicesHeading {
+    width: 55%;
+    font-family: "Raleway", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* border: 1px solid black; */
+}
+
+.ServicesHeading h2 {
+    font-size: 38px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.ServicesHeading h2 span {
+    color: #A1BAFF;
+}
+
+.ServicesHeading p {
+    font-size: 18px;
+    text-align: center;
+    color: #6A6A6A;
+}
+
+/* --------------------------------- Button Styling -------------------------------------- */
+.bookbtn button {
+    width: 240px;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: none;
+    border-radius: 40px;
+    padding: 14px 10px 14px 10px;
+    gap: 16px;
+    position: relative;
+    background-color: #2966A2;
+    transition: transform 0.2s ease;
+}
+
+.bookbtn button:hover {
+    transform: scale(1.05);
+}
+
+#bookIt {
+    color : white;
+    position: absolute;
+    left: 28px;
+    font-size: 16px;
+}
+
+#bookArr {
+    text-decoration: none;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    padding-bottom: 2px;
+    background-color: white;
+    position: absolute;
+    right: 6px;
+    transition: transform 0.5s ease;
+}
+
+#bookArr p {
+    font-size: 22px;
+}
+
+#bookArr:hover {
+    transform: rotateZ(-45deg);
+    background-color: black;
+    color: white;
+}

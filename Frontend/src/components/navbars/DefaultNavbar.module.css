@@ -1,0 +1,58 @@
+.navContainer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 24px;
+}
+
+.navLeft {
+    font-family: "Raleway", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #114C87;
+    cursor: pointer;
+}
+
+.navCenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    list-style-type: none;
+}
+
+.navCenter a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #114C87;
+    font-family: "Poppins", sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease, padding 0.2s ease;
+    padding: 4px 14px;
+    outline: none;
+    border-radius: 16px;
+}
+
+.navCenter a:hover {
+    background-color: #114C87;
+    color: white;
+    padding: 4px 14px 4px 14px;
+}
+
+.navRight {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 28px 8px 28px;
+    border-radius: 18px;
+    border: none;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to bottom, rgba(41, 102, 162, 1) 0%, rgba(41, 102, 162, 1) 30%, rgba(14, 35, 72, 0.8) 100%);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.navRight:hover {
+    opacity: 0.8;
+    transform: scale(1.04);
+}

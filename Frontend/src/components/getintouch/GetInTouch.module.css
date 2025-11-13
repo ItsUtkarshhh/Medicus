@@ -1,0 +1,76 @@
+.getInTouchSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  overflow: hidden;
+}
+
+.contentWrapper {
+  width: 85%;
+  height: 360px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  border-radius: 28px;
+  padding: 40px 60px;
+  background: linear-gradient(to right, #2966A2 0%, #FFEEC8 100%);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.ctaHeading {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  z-index: 2;
+}
+
+.ctaHeading h1 {
+  font-size: 28px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+.ctaHeading p {
+  font-size: 14px;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+.buttonStyle {
+  width: 160px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.buttonStyle:hover {
+  transform: scale(1.05);
+  background-color: rgb(40, 40, 40);
+}
+
+.imgContainer {
+  position: absolute;
+  right: -40px;
+  bottom: 0;
+  height: 100%;
+  z-index: 1;
+}
+
+.imgContainer img {
+  height: 100%;
+  object-fit: contain;
+}

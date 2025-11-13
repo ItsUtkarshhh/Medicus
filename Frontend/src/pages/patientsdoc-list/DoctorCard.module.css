@@ -1,0 +1,116 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    /* width: 275px; */
+    height: 330px;
+    background: #cee4ff;
+    border: 1.5px solid rgb(21, 21, 21);;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease-in-out;
+    overflow: hidden;
+
+}
+
+.card:hover {
+    transform: scale(1.06);
+}
+
+.newTabIcon {
+    transform: rotate(-45deg);
+    font-size: 18px;
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: white;
+    background-color: rgb(21, 21, 21);;
+    border: none;
+    cursor: pointer;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    color: #000;
+}
+
+.specialization {
+    display: inline-block;
+    background-color: #33438B;
+    color: white;
+    padding: 5px 16px;
+    font-size: 13px;
+    border-radius: 15px;
+    margin: 12px 0 12px 0;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.icon {
+    height: 35px;
+    width: 35px;
+    background-color:  rgb(21, 21, 21);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 50%;
+}
+
+.phone,
+.timing {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    color: rgb(21, 21, 21);
+    gap: 4px;
+}
+
+.doctorImg {
+    position: absolute;
+    height: 250px;
+    bottom: 50px;
+    right: -60px;
+    object-fit: cover;
+    margin-left: 0%;
+    /* border-radius: 12px; */
+}
+
+.bookBtn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 14px 0;
+    background: #222;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 0 0 18px 18px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+}

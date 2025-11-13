@@ -1,0 +1,184 @@
+.footerContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* border: 2px solid black; */
+    position: relative;
+    gap: 5px;
+    margin-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 50px;
+    color: white;
+    background-color: #1E2841;
+}
+
+.footerHeading {
+    /* border: 2px solid black; */
+    padding: 20px;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footerHeading h1 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 650;
+}
+
+.footerHeading p {
+    /* border: 2px solid black; */
+    font-size: 14px;
+}
+
+.footerContent {
+    /* border: 2px solid black; */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 4px 20px 4px 20px;
+}
+
+.footerContentColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.footerContentColumn p {
+    font-size: 14px;
+}
+
+.contactTime {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    /* border: 1px solid black; */
+    gap: 16px;
+}
+
+/* .contactTime div {
+    border: 1px solid black;
+} */
+
+.contactTime div p {
+    font-size: 14px;
+}
+
+.contact, .timings {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.phone, .calendar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #202020;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.phone:hover, .calendar:hover {
+    transform: scale(1.1);
+}
+
+.connect {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+    /* border: 1px solid black; */
+}
+
+.connect p {
+    font-size: 16px;
+    /* border: 1px solid black; */
+}
+
+.connect div {
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.connect div input {
+    width: 70%;
+    padding: 8px 10px 8px 10px;
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+    /* border: 1px solid black; */
+    border: none;
+    font-family: "Poppins", sans-serif;
+}
+
+.connect div button {
+    width: 30%;
+    padding: 8px 10px 8px 10px;
+    /* border: 1px solid black; */
+    border: none;
+    border-left-width: 0;
+    border-bottom-right-radius: 18px;
+    border-top-right-radius: 18px;
+    background-color: #D02600;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    transition: opacity 0.4s ease;
+    cursor: pointer;
+}
+
+.connect div button:hover {
+    /* transform: scale(1.04); */
+    opacity: 0.8;
+}
+
+/* ---------------------------------------------------------------- */
+
+.footerendstyle {
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background-color: #202020;
+    justify-content: space-between;
+    padding: 10px 14px 10px 14px;
+}
+
+.item1 {
+  color: rgb(182, 182, 182);
+  font-size: 12px;
+}
+
+.terms {
+    font-size: 12px;
+    display: flex;
+    gap: 20px;
+    color: rgb(182, 182, 182);
+}
+h1 {
+  font-family: "Raleway", sans-serif;
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+}

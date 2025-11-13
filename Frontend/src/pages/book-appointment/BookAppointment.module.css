@@ -1,0 +1,364 @@
+.bookingContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.pageTitle p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 4px;
+  /* border: 1px solid black; */
+}
+
+.pageTitle span {
+  font-size: 30px;
+  font-weight: 550;
+  color: #134271;
+  /* margin-bottom: 8px; */
+  /* border: 1px solid black; */
+}
+
+.pageTitle {
+  color: #134271;
+}
+
+.doctorInfo {
+  background-color: #f7faff;
+  border: 2px solid #134271;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(19, 66, 113, 0.1);
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profileHeader img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #134271;
+}
+
+.profileHeader div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profileHeader h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #134271;
+}
+
+.profileHeader h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #134271;
+  background-color: #cee6ff;
+  padding: 5px 15px;
+  border-radius: 15px;
+  width: max-content;
+}
+
+.bookingDetails {
+  background-color: #f7faff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bookingDetails h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #134271;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label,
+.paymentDetails legend {
+  font-size: 14px;
+  font-weight: 500;
+  color: #134271;
+}
+
+.bookingDetails input,
+.bookingDetails select,
+.bookingDetails textarea {
+  background-color: #f0f4f8;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  color: #333;
+  transition: border-color 0.2s ease;
+}
+
+.bookingDetails input:focus,
+.bookingDetails select:focus,
+.bookingDetails textarea:focus {
+  border-color: #134271;
+  outline: none;
+}
+
+.dateAndSlots {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.calendarWrap,
+.slotsWrap {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f7faff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.react-calendar {
+  border: none;
+  width: 100%;
+  max-width: 500px;
+  background-color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.react-calendar__tile {
+  padding: 10px 0;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.react-calendar__tile--active {
+  background-color: #134271;
+  color: white;
+}
+
+.leaveMarked {
+  background-color: #ff4d4d !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.slotGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, auto);
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.slot {
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background-color: #f0f4f8;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.slot:hover {
+  transform: scale(1.05);
+}
+
+.available {
+  background-color: #cee4ff;
+  color: #134271;
+  font-size: 16px;
+  border: 2px solid #134271;
+}
+
+.booked {
+  background-color: orange;
+  color: white;
+}
+
+.leave {
+  background-color: rgb(219, 101, 101);
+  color: red;
+}
+
+.selected {
+  background-color: #134271;
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+.paymentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 20px;
+}
+
+.formGroup legend {
+  /* padding-left: 20px; */
+  font-size: 16px;
+  font-weight: 500;
+  color: #134271;
+  padding: 0px 8px;
+}
+
+#paymentMethodFieldset {
+  border-radius: 10px;
+  padding: 20px;
+  position: relative;
+  border: 2px solid black;
+}
+
+.paymentOptions {
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.paymentOptions label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border: 2px solid #134271;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.paymentOptions label:hover {
+  background-color: #134271;
+  color: white;
+}
+
+.paymentOptions input[type="radio"] {
+  accent-color: #134271;
+}
+
+.ctaBtns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.ctaBtns button {
+  font-size: 14px;
+  padding: 12px 28px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(to bottom, #2966A2, #1f4b7a);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ctaBtns button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(41, 102, 162, 0.3);
+}
+
+.secondaryBtn {
+  background-color: #d32f2f;
+}
+
+.secondaryBtn:hover {
+  background-color: #b71c1c;
+}
+
+.warning {
+  font-size: 14px;
+  color: #d32f2f;
+  font-weight: 500;
+  margin-top: 8px;
+  align-items: center;
+  /* border: 1px solid black; */
+  text-align: center;
+  padding: 15px 0px;
+  background-color: rgb(255, 225, 225);
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .profileHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .dateAndSlots {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .slotGrid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .ctaBtns {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .ctaBtns button {
+    width: 100%;
+  }
+
+  .bookingDetails input,
+  .bookingDetails select,
+  .bookingDetails textarea {
+    width: 100%;
+  }
+
+  .calendarWrap,
+  .slotsWrap {
+    padding: 20px;
+  }
+
+  .react-calendar {
+    max-width: 100%;
+  }
+}
